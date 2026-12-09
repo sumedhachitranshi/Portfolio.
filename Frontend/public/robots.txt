@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /owner-vault-94x7k2
